@@ -1,0 +1,3 @@
+# Unity packages and samples (not written by me): exclude from GitHub language stats
+"2d primero/Assets/TextMesh Pro/**" linguist-vendored
+"2d primero/Assets/Samples/**" linguist-vendored
